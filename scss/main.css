@@ -1,0 +1,1402 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Google Sans Flex", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0px auto;
+}
+
+body {
+  background-color: rgb(255, 255, 255);
+}
+body.active {
+  background-color: gray;
+}
+body.active header {
+  background-color: #262626;
+}
+body.active nav {
+  padding: 20px 0px;
+}
+body.active nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: gray;
+  padding: 10px 30px;
+  border-radius: 100px;
+  transition: all 0.3s ease;
+}
+body.active nav .container:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+body.active nav .container .nav_img_1 {
+  width: 110px;
+}
+body.active nav .container .nav_img_1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active nav .container .nav_img_2 {
+  width: 60px;
+}
+body.active nav .container .nav_img_2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active nav .container .darkmode button {
+  padding: 10px 20px;
+  background-color: white;
+  color: rgb(0, 0, 0);
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+body.active nav .container .darkmode button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+body.active nav .container .darkmode button:active {
+  transform: scale(0.9);
+}
+body.active .hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body.active .hero .container .hero_info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f9b800;
+  margin-bottom: 15px;
+}
+body.active .hero .container .hero_info h1 {
+  font-size: 50px;
+  font-weight: 700;
+  color: #ffffff;
+  width: 530px;
+  margin-bottom: 25px;
+}
+body.active .hero .container .hero_info .hero_box .hero_card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+body.active .hero .container .hero_info .hero_box .hero_card button {
+  padding: 10px 20px;
+  background-color: #262626;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-top: 15px;
+  box-shadow: 0px 0px 5px 1px gray;
+  transition: all 0.3s ease;
+}
+body.active .hero .container .hero_info .hero_box .hero_card button i {
+  font-size: 24px;
+  color: #f9b800;
+  margin-right: 10px;
+}
+body.active .hero .container .hero_info .hero_box .hero_card button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #f9b800;
+}
+body.active .hero .container .hero_info .hero_box .hero_card button:active {
+  transform: scale(0.9);
+}
+body.active .hero .container .hero_info .hero_btn button {
+  padding: 10px 30px;
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+body.active .hero .container .hero_info .hero_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+body.active .hero .container .hero_info .hero_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #262626;
+  color: white;
+  border: 1px solid white;
+}
+body.active .hero .container .hero_info .hero_btn button:active {
+  transform: scale(0.9);
+}
+body.active .hero .container .hero_img img {
+  width: 650px;
+}
+body.active .hero .container .hero_img img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active .Phasellus {
+  background-color: gray;
+}
+body.active .Phasellus .container {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  justify-content: center;
+}
+body.active .Phasellus .container .Phasellus_text h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 30px;
+  width: 450px;
+}
+body.active .Phasellus .container .Phasellus_text a {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+body.active .Phasellus .container .Phasellus_text p {
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  width: 470px;
+}
+body.active .Phasellus .container .Phasellus_text .Phasellus_btn button {
+  padding: 10px 30px;
+  background-color: gray;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  border-radius: 100px;
+  margin-top: 40px;
+  box-shadow: 0px 0px 5px 1px #262626;
+  transition: all 0.3s ease;
+}
+body.active .Phasellus .container .Phasellus_text .Phasellus_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+body.active .Phasellus .container .Phasellus_text .Phasellus_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  color: #262626;
+  background-color: transparent;
+  border: 1px solid #262626;
+}
+body.active .Phasellus .container .Phasellus_text .Phasellus_btn button:active {
+  transform: scale(0.9);
+}
+body.active .Phasellus .container .Phasellus_img {
+  width: 560px;
+}
+body.active .Phasellus .container .Phasellus_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active .Cursus {
+  background-color: #262626;
+  padding: 40px 0px;
+}
+body.active .Cursus .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body.active .Cursus .container .Cursus_info h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #f9b800;
+  width: 470px;
+  margin-bottom: 20px;
+}
+body.active .Cursus .container .Cursus_info h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  width: 440px;
+}
+body.active .Cursus .container .Cursus_info .Cursus_btn button {
+  padding: 10px 30px;
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+body.active .Cursus .container .Cursus_info .Cursus_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+body.active .Cursus .container .Cursus_info .Cursus_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+body.active .Cursus .container .Cursus_info .Cursus_btn button:active {
+  transform: scale(0.9);
+}
+body.active .Cursus .container .Cursus_box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 {
+  border: 1px solid transparent;
+  background-color: white;
+  padding: 25px 40px;
+  width: 250px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1:hover {
+  transform: translateY(-5px);
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1:active {
+  transform: scale(0.9);
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h1 :nth-child(1) {
+  color: #f9b800;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 {
+  border: 1px solid transparent;
+  background-color: #f9b800;
+  padding: 25px 40px;
+  width: 250px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2:active {
+  transform: scale(0.9);
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h1 :nth-child(1) {
+  color: #ffffff;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 200px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 {
+  border: 1px solid transparent;
+  background-color: #f9b800;
+  padding: 25px 40px;
+  width: 270px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1:active {
+  transform: scale(0.9);
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h1 :nth-child(1) {
+  color: #ffffff;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 {
+  border: 1px solid transparent;
+  background-color: #ffffff;
+  padding: 25px 40px;
+  width: 270px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2:hover {
+  transform: translateY(-5px);
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2:active {
+  transform: scale(0.9);
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h1 :nth-child(1) {
+  color: #f9b800;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+body.active .Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+body.active .what .container {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+  justify-content: center;
+  border: 1px solid black;
+  border-radius: 100px;
+  padding: 50px;
+  box-shadow: 0px 0px 5px 1px #262626;
+  background: linear-gradient(90deg, #ffffff, #8cffc1, #6f84ff, #3017ff);
+  background-size: 200%;
+  background-position: 0%;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  animation: move 4s linear infinite;
+}
+@keyframes move {
+  from {
+    background-position: 0%;
+  }
+  to {
+    background-position: 200%;
+  }
+}
+body.active .what .container .what_img {
+  width: 350px;
+}
+body.active .what .container .what_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active .what .container .what_info h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 20px;
+}
+body.active .what .container .what_info p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #262626;
+  width: 400px;
+  margin-bottom: 15px;
+}
+body.active .what .container .what_info h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #262626;
+}
+body.active .what .container .what_info .what_icon {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+}
+body.active .what .container .what_info .what_icon .what_icon_left i {
+  font-size: 15px;
+  color: #262626;
+  transition: all 0.3s ease;
+}
+body.active .what .container .what_info .what_icon .what_icon_left i:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+body.active .what .container .what_info .what_icon .what_icon_left i:active {
+  transform: scale(0.9);
+}
+body.active .what .container .what_info .what_icon .what_icon_right i {
+  font-size: 15px;
+  color: #f9b800;
+  transition: all 0.3s ease;
+}
+body.active .what .container .what_info .what_icon .what_icon_right i:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+body.active .what .container .what_info .what_icon .what_icon_right i:active {
+  transform: scale(0.9);
+}
+body.active .integer {
+  background-color: #262626;
+  padding: 50px 0px;
+}
+body.active .integer .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+body.active .integer .container .integer_info h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  width: 450px;
+}
+body.active .integer .container .integer_info .integer_box .integer_card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+body.active .integer .container .integer_info .integer_box .integer_card .integer_btn button {
+  padding: 10px 20px;
+  background-color: #262626;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  box-shadow: 0px 0px 5px 1px gray;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+body.active .integer .container .integer_info .integer_box .integer_card .integer_btn button i {
+  font-size: 24px;
+  color: #f9b800;
+  margin-right: 10px;
+}
+body.active .integer .container .integer_info .integer_box .integer_card .integer_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  border: 1px solid #f9b800;
+}
+body.active .integer .container .integer_info .integer_box .integer_card .integer_btn button:active {
+  transform: scale(0.9);
+}
+body.active .integer .container .integer_info .integer_button button {
+  padding: 10px 30px;
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+body.active .integer .container .integer_info .integer_button button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+body.active .integer .container .integer_info .integer_button button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #262626;
+  color: white;
+  border: 1px solid white;
+}
+body.active .integer .container .integer_info .integer_button button:active {
+  transform: scale(0.9);
+}
+body.active .integer .container .integer_img {
+  width: 600px;
+}
+body.active .integer .container .integer_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body.active .magna {
+  background-color: gray;
+}
+body.active .magna .container .magna_title {
+  text-align: center;
+  padding: 50px;
+}
+body.active .magna .container .magna_title h1 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+body.active .magna .container .magna_title p {
+  font-size: 25px;
+  font-weight: 400;
+  color: #262626;
+}
+body.active .magna .container .magna_box .magna_card {
+  background-color: #262626;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px;
+  color: #ffffff;
+  border-radius: 50px;
+  margin-top: 20px;
+  box-shadow: 0px 0px 5px 1px darkgray;
+  transition: all 0.3s ease;
+}
+body.active .magna .container .magna_box .magna_card:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+body.active .magna .container .magna_box .magna_card .magna_card_text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+body.active .magna .container .magna_box .magna_card .magna_card_text p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #ffffff;
+  width: 850px;
+}
+body.active .magna .container .magna_box .magna_card .magna_card_icon i {
+  font-size: 30px;
+  color: #f9b800;
+  transform: rotate(45deg);
+}
+
+header {
+  background-color: #feedbc;
+}
+
+nav {
+  padding: 20px 0px;
+}
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  padding: 10px 30px;
+  border-radius: 100px;
+  transition: all 0.3s ease;
+}
+nav .container:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+nav .container .nav_img_1 {
+  width: 110px;
+}
+nav .container .nav_img_1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+nav .container .nav_img_2 {
+  width: 60px;
+}
+nav .container .nav_img_2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+nav .container .darkmode button {
+  padding: 10px 20px;
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+nav .container .darkmode button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+nav .container .darkmode button:active {
+  transform: scale(0.9);
+}
+
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero .container .hero_info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f9b800;
+  margin-bottom: 15px;
+}
+.hero .container .hero_info h1 {
+  font-size: 50px;
+  font-weight: 700;
+  color: #262626;
+  width: 530px;
+  margin-bottom: 25px;
+}
+.hero .container .hero_info .hero_box .hero_card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.hero .container .hero_info .hero_box .hero_card button {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #262626;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+.hero .container .hero_info .hero_box .hero_card button i {
+  font-size: 24px;
+  color: #f9b800;
+  margin-right: 10px;
+}
+.hero .container .hero_info .hero_box .hero_card button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #f9b800;
+}
+.hero .container .hero_info .hero_box .hero_card button:active {
+  transform: scale(0.9);
+}
+.hero .container .hero_info .hero_btn button {
+  padding: 10px 30px;
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+.hero .container .hero_info .hero_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+.hero .container .hero_info .hero_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #262626;
+}
+.hero .container .hero_info .hero_btn button:active {
+  transform: scale(0.9);
+}
+.hero .container .hero_img img {
+  width: 650px;
+}
+.hero .container .hero_img img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.Phasellus {
+  background-color: #f9b800;
+}
+.Phasellus .container {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  justify-content: center;
+}
+.Phasellus .container .Phasellus_text h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 30px;
+  width: 450px;
+}
+.Phasellus .container .Phasellus_text a {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+.Phasellus .container .Phasellus_text p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #262626;
+  width: 470px;
+}
+.Phasellus .container .Phasellus_text .Phasellus_btn button {
+  padding: 10px 30px;
+  background-color: #262626;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  border-radius: 100px;
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+.Phasellus .container .Phasellus_text .Phasellus_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+.Phasellus .container .Phasellus_text .Phasellus_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  color: #262626;
+  background-color: transparent;
+  border: 1px solid #262626;
+}
+.Phasellus .container .Phasellus_text .Phasellus_btn button:active {
+  transform: scale(0.9);
+}
+.Phasellus .container .Phasellus_img {
+  width: 560px;
+}
+.Phasellus .container .Phasellus_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.Cursus {
+  background-color: #262626;
+  padding: 40px 0px;
+}
+.Cursus .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.Cursus .container .Cursus_info h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #f9b800;
+  width: 470px;
+  margin-bottom: 20px;
+}
+.Cursus .container .Cursus_info h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  width: 440px;
+}
+.Cursus .container .Cursus_info .Cursus_btn button {
+  padding: 10px 30px;
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+.Cursus .container .Cursus_info .Cursus_btn button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+.Cursus .container .Cursus_info .Cursus_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+.Cursus .container .Cursus_info .Cursus_btn button:active {
+  transform: scale(0.9);
+}
+.Cursus .container .Cursus_box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 {
+  border: 1px solid transparent;
+  background-color: white;
+  padding: 25px 40px;
+  width: 250px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1:hover {
+  transform: translateY(-5px);
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1:active {
+  transform: scale(0.9);
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h1 :nth-child(1) {
+  color: #f9b800;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_1 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 {
+  border: 1px solid transparent;
+  background-color: #f9b800;
+  padding: 25px 40px;
+  width: 250px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2:active {
+  transform: scale(0.9);
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h1 :nth-child(1) {
+  color: #ffffff;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_1 .Cursus_card_2 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 200px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 {
+  border: 1px solid transparent;
+  background-color: #f9b800;
+  padding: 25px 40px;
+  width: 270px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1:active {
+  transform: scale(0.9);
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h1 :nth-child(1) {
+  color: #ffffff;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_1 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 {
+  border: 1px solid transparent;
+  background-color: #ffffff;
+  padding: 25px 40px;
+  width: 270px;
+  border-radius: 50px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2:hover {
+  transform: translateY(-5px);
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2:active {
+  transform: scale(0.9);
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 img {
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 10px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h1 :nth-child(1) {
+  color: #f9b800;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 5px;
+}
+.Cursus .container .Cursus_box .Cursus_crads_2 .Cursus_card_2 p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #262626;
+}
+
+.what .container {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+  justify-content: center;
+  border: 1px solid black;
+  border-radius: 100px;
+  padding: 50px;
+  background: linear-gradient(90deg, #ffffff, #8cffc1, #6f84ff, #3017ff);
+  background-size: 200%;
+  background-position: 0%;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  animation: move 4s linear infinite;
+}
+@keyframes move {
+  from {
+    background-position: 0%;
+  }
+  to {
+    background-position: 200%;
+  }
+}
+.what .container .what_img {
+  width: 350px;
+}
+.what .container .what_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.what .container .what_info h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 20px;
+}
+.what .container .what_info p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #262626;
+  width: 400px;
+  margin-bottom: 15px;
+}
+.what .container .what_info h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #262626;
+}
+.what .container .what_info .what_icon {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+}
+.what .container .what_info .what_icon .what_icon_left i {
+  font-size: 15px;
+  color: #262626;
+  transition: all 0.3s ease;
+}
+.what .container .what_info .what_icon .what_icon_left i:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+.what .container .what_info .what_icon .what_icon_left i:active {
+  transform: scale(0.9);
+}
+.what .container .what_info .what_icon .what_icon_right i {
+  font-size: 15px;
+  color: #f9b800;
+  transition: all 0.3s ease;
+}
+.what .container .what_info .what_icon .what_icon_right i:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+.what .container .what_info .what_icon .what_icon_right i:active {
+  transform: scale(0.9);
+}
+
+.integer {
+  background-color: #f9b800;
+  padding: 50px 0px;
+}
+.integer .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+.integer .container .integer_info h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #262626;
+  width: 450px;
+}
+.integer .container .integer_info .integer_box .integer_card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.integer .container .integer_info .integer_box .integer_card .integer_btn button {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #262626;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+.integer .container .integer_info .integer_box .integer_card .integer_btn button i {
+  font-size: 24px;
+  color: #f9b800;
+  margin-right: 10px;
+}
+.integer .container .integer_info .integer_box .integer_card .integer_btn button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  border: 1px solid #f9b800;
+}
+.integer .container .integer_info .integer_box .integer_card .integer_btn button:active {
+  transform: scale(0.9);
+}
+.integer .container .integer_info .integer_button button {
+  padding: 10px 30px;
+  background-color: #262626;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  border-radius: 100px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+.integer .container .integer_info .integer_button button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+.integer .container .integer_info .integer_button button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  border: 1px solid #262626;
+}
+.integer .container .integer_info .integer_button button:active {
+  transform: scale(0.9);
+}
+.integer .container .integer_img {
+  width: 600px;
+}
+.integer .container .integer_img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.magna {
+  background-color: #262626;
+  padding: 40px 0px;
+}
+.magna .container .magna_title {
+  text-align: center;
+  padding: 50px;
+}
+.magna .container .magna_title h1 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+.magna .container .magna_title p {
+  font-size: 25px;
+  font-weight: 400;
+  color: white;
+}
+.magna .container .magna_box .magna_card {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px;
+  border-radius: 50px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.magna .container .magna_box .magna_card:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+.magna .container .magna_box .magna_card .magna_card_text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 15px;
+}
+.magna .container .magna_box .magna_card .magna_card_text p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #262626;
+  width: 850px;
+}
+.magna .container .magna_box .magna_card .magna_card_icon i {
+  font-size: 30px;
+  color: #f9b800;
+  transform: rotate(45deg);
+}
+
+footer {
+  background-color: #FEEDBC;
+  padding: 50px 0px;
+}
+footer .container .footer_text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 0px;
+  border-bottom: 1px solid #262626;
+}
+footer .container .footer_text h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #262626;
+  width: 600px;
+}
+footer .container .footer_text button {
+  padding: 10px 30px;
+  background-color: #f9b800;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 700;
+  color: #262626;
+  border-radius: 100px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+footer .container .footer_text button i {
+  font-size: 25px;
+  margin-left: 70px;
+}
+footer .container .footer_text button:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #262626;
+}
+footer .container .footer_text button:active {
+  transform: scale(0.9);
+}
+footer .container .footer_abdulaziz h2 {
+  font-size: 20px;
+  font-weight: 400;
+  color: darkred;
+  text-align: center;
+  padding: 20px 0px;
+}/*# sourceMappingURL=main.css.map */
